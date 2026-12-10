@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" height="260">
+  <defs>
+    <!-- Фон самой карточки шапки -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <!-- Едва заметная синяя подсветка справа -->
+    <radialGradient id="rightAura" cx="85%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Градиент для сетки на правой части баннера -->
+    <linearGradient id="gridFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Сетка для визуального объема (вместо фото) -->
+    <pattern id="techGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#38bdf8" stroke-width="0.8"/>
+    </pattern>
+
+    <mask id="gridMask">
+      <rect x="24" y="24" width="852" height="212" rx="14" fill="url(#gridFade)"/>
+    </mask>
+
+    <!-- Неоновое свечение молний -->
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="260">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .text-hi {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        fill: #94a3b8;
+      }
+      .text-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 700;
+        fill: #f8fafc;
+        letter-spacing: -0.5px;
+      }
+      .text-sub {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 14px;
+        fill: #64748b;
+      }
+
+      /* Базовые стили для всех 6 молний */
+      .bolt-outer {
+        fill: none;
+        stroke: #38bdf8;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        filter: url(#glow);
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
+        opacity: 0;
+      }
+      .bolt-core {
+        fill: none;
+        stroke: #e0f2fe;
+        stroke-width: 1.2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 100;
+        stroke-dashoffset: 100;
+        opacity: 0;
+      }
+
+      /* Разные некратные циклы создают эффект рандома */
+      .b1 { animation: strike 8.3s ease-in-out infinite 0s; }
+      .b2 { animation: strike 11.7s ease-in-out infinite -3.2s; }
+      .b3 { animation: strike 9.1s ease-in-out infinite -5.8s; }
+      .b4 { animation: strike 13.3s ease-in-out infinite -1.9s; }
+      .b5 { animation: strike 10.9s ease-in-out infinite -7.4s; }
+      .b6 { animation: strike 14.5s ease-in-out infinite -4.1s; }
+
+      /* Плавное появление, пробег и затухание разряда */
+      @keyframes strike {
+        0%   { stroke-dashoffset: 100;  opacity: 0; }
+        5%   { stroke-dashoffset: 0;    opacity: 1; }
+        9%   { stroke-dashoffset: 0;    opacity: 0.75; }
+        13%  { stroke-dashoffset: 0;    opacity: 1; }
+        20%  { stroke-dashoffset: -100; opacity: 0; }
+        100% { stroke-dashoffset: -100; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Основная карточка шапки (с отступом 24px, чтобы молнии гуляли вокруг нее) -->
+  <rect x="24" y="24" width="852" height="212" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="24" y="24" width="852" height="212" rx="14" fill="url(#rightAura)"/>
+  <rect x="24" y="24" width="852" height="212" rx="14" fill="url(#techGrid)" mask="url(#gridMask)"/>
+
+  <!-- Декоративные тонкие линии справа для баланса композиции -->
+  <g opacity="0.25" stroke="#38bdf8" fill="none" stroke-width="1">
+    <circle cx="770" cy="130" r="68" stroke-dasharray="6 6"/>
+    <circle cx="770" cy="130" r="42"/>
+    <line x1="650" y1="130" x2="728" y2="130"/>
+    <circle cx="650" cy="130" r="3" fill="#38bdf8"/>
+  </g>
+
+  <!-- Текст в левой части шапки -->
+  <text x="68" y="96" class="text-hi">Hi, I'm</text>
+  <text x="66" y="150" class="text-name">Rostislav</text>
+  <text x="68" y="186" class="text-sub">Computer Engineering • Systems • Leadership</text>
+
+  <!-- === 6 МОЛНИЙ ПО ПЕРИМЕТРУ ШАПКИ === -->
+
+  <!-- 1. Верхний левый край -->
+  <path class="bolt-outer b1" pathLength="100" d="M 60 24 L 115 14 L 155 29 L 210 12 L 265 26 L 315 17 L 360 24"/>
+  <path class="bolt-core  b1" pathLength="100" d="M 60 24 L 115 14 L 155 29 L 210 12 L 265 26 L 315 17 L 360 24"/>
+
+  <!-- 2. Верхний правый край -->
+  <path class="bolt-outer b2" pathLength="100" d="M 505 24 L 560 13 L 610 28 L 670 11 L 725 26 L 785 15 L 845 24"/>
+  <path class="bolt-core  b2" pathLength="100" d="M 505 24 L 560 13 L 610 28 L 670 11 L 725 26 L 785 15 L 845 24"/>
+
+  <!-- 3. Правая грань -->
+  <path class="bolt-outer b3" pathLength="100" d="M 855 24 L 878 38 L 889 78 L 870 118 L 888 162 L 873 205 L 858 236"/>
+  <path class="bolt-core  b3" pathLength="100" d="M 855 24 L 878 38 L 889 78 L 870 118 L 888 162 L 873 205 L 858 236"/>
+
+  <!-- 4. Нижний правый край -->
+  <path class="bolt-outer b4" pathLength="100" d="M 835 236 L 780 247 L 725 231 L 665 249 L 610 233 L 550 244 L 490 236"/>
+  <path class="bolt-core  b4" pathLength="100" d="M 835 236 L 780 247 L 725 231 L 665 249 L 610 233 L 550 244 L 490 236"/>
+
+  <!-- 5. Нижний левый край -->
+  <path class="bolt-outer b5" pathLength="100" d="M 395 236 L 340 248 L 285 232 L 225 247 L 170 231 L 115 245 L 55 236"/>
+  <path class="bolt-core  b5" pathLength="100" d="M 395 236 L 340 248 L 285 232 L 225 247 L 170 231 L 115 245 L 55 236"/>
+
+  <!-- 6. Левая грань -->
+  <path class="bolt-outer b6" pathLength="100" d="M 42 236 L 20 218 L 11 175 L 28 132 L 12 88 L 26 48 L 42 24"/>
+  <path class="bolt-core  b6" pathLength="100" d="M 42 236 L 20 218 L 11 175 L 28 132 L 12 88 L 26 48 L 42 24"/>
+</svg>
