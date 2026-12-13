@@ -1,15 +1,8 @@
 <p align="center">
-  <img src="./header.svg" alt="Rostislav Header" width="100%" />
+  <img src="./banner.jpeg" alt="Rostyslav" width="100%" />
 </p>
 
 <h3 align="center">Builder. Organizer. Problem Solver.</h3>
-
-<p align="center">
-  <a href="https://t.me/ТВОЙ_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-  <a href="https://linkedin.com/in/ТВОЙ_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ТВОЯ_ПОЧТА@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/ТВОЙ_НИК"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
 
 ---
 
