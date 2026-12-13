@@ -20,39 +20,42 @@ That curiosity turns into building: structured databases, cross-platform web too
 
 ### Tech I Use
 
-**Languages**
 <p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img height="26" src="https://img.shields.io/badge/C-1E232A?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+  <img height="26" src="https://img.shields.io/badge/C%2B%2B-1E232A?style=flat-square&logo=cplusplus&logoColor=659AD2" alt="C++" />
+  <img height="26" src="https://img.shields.io/badge/C%23-1E232A?style=flat-square" alt="C#" />
+  <img height="26" src="https://img.shields.io/badge/Python-1E232A?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+  <img height="26" src="https://img.shields.io/badge/JavaScript-1E232A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img height="26" src="https://img.shields.io/badge/TypeScript-1E232A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img height="26" src="https://img.shields.io/badge/HTML5-1E232A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img height="26" src="https://img.shields.io/badge/CSS3-1E232A?style=flat-square&logo=css&logoColor=38BDF8" alt="CSS3" />
 </p>
 
-**Backend & Databases**
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-5A67D8?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img height="26" src="https://img.shields.io/badge/Node.js-1E232A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img height="26" src="https://img.shields.io/badge/PostgreSQL-1E232A?style=flat-square&logo=postgresql&logoColor=4A90E2" alt="PostgreSQL" />
+  <img height="26" src="https://img.shields.io/badge/Prisma-1E232A?style=flat-square&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+  <img height="26" src="https://img.shields.io/badge/Supabase-1E232A?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
 </p>
 
-**Tools & OS**
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white" alt="Mermaid" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows" />
+  <img height="26" src="https://img.shields.io/badge/Docker-1E232A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img height="26" src="https://img.shields.io/badge/Git-1E232A?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img height="26" src="https://img.shields.io/badge/Mermaid-1E232A?style=flat-square&logo=mermaid&logoColor=FF3670" alt="Mermaid" />
+  <img height="26" src="https://img.shields.io/badge/VS%20Code-1E232A?style=flat-square" alt="VS Code" />
+  <img height="26" src="https://img.shields.io/badge/Visual%20Studio-1E232A?style=flat-square" alt="Visual Studio" />
+  <img height="26" src="https://img.shields.io/badge/Ubuntu-1E232A?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu" />
+  <img height="26" src="https://img.shields.io/badge/Windows-1E232A?style=flat-square" alt="Windows" />
 </p>
 
-### Featured Projects
+### Currently Working On
 
-Soon...
+<a href="https://github.com/Rostislav77-hub/To-Do-List">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./card-todo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./card-todo-light.svg" />
+    <img src="./card-todo-dark.svg" alt="To-Do List — Minimalist task management web app" width="100%" />
+  </picture>
+</a>
 
 
