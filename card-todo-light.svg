@@ -1,0 +1,83 @@
+<svg width="850" height="170" viewBox="0 0 850 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="849" height="169" rx="12" />
+    </clipPath>
+    <linearGradient id="amber-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+    <radialGradient id="glow-top-light" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-bottom-light" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="850" height="170" fill="#FFFFFF" />
+
+    <text x="28" y="38" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">To-Do List</text>
+
+    <rect x="142" y="20" width="90" height="22" rx="11" fill="#FFF8C5" stroke="#E5C56B" stroke-width="1" />
+    <circle cx="155" cy="31" r="3.5" fill="#D97706" />
+    <text x="164" y="34.5" fill="#9A6700" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Refactoring</text>
+
+    <text x="28" y="69" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Minimalist task management web app built with Vanilla JS.</text>
+    <text x="28" y="90" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Currently refactoring the application architecture and UI.</text>
+
+    <rect x="28" y="122" width="78" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <text x="67" y="138" text-anchor="middle" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">JavaScript</text>
+
+    <rect x="114" y="122" width="76" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <text x="152" y="138" text-anchor="middle" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">HTML/CSS</text>
+
+    <rect x="198" y="122" width="48" height="24" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1" />
+    <text x="222" y="138" text-anchor="middle" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">PWA</text>
+
+    <text x="506" y="138" text-anchor="end" fill="#656D76" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="11.5">Rostislav77-hub/To-Do-List ↗</text>
+
+    <rect x="530" y="0" width="320" height="170" fill="#0B0C12" />
+    <circle cx="810" cy="25" r="110" fill="url(#glow-top-light)" />
+    <circle cx="560" cy="160" r="90" fill="url(#glow-bottom-light)" />
+    <line x1="530" y1="0" x2="530" y2="170" stroke="#D0D7DE" stroke-width="1" />
+
+    <circle cx="796" cy="18" r="6.5" fill="#141620" stroke="#A67628" stroke-width="0.9" />
+    <path d="M793.5 18 L795.2 19.7 L798.5 16.3" stroke="#D99B38" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="814" cy="18" r="6.5" fill="#141620" stroke="#2D3142" stroke-width="0.9" />
+    <circle cx="814" cy="18" r="2" stroke="#8B949E" stroke-width="1" />
+    <circle cx="832" cy="18" r="6.5" fill="#141620" stroke="#2D3142" stroke-width="0.9" />
+    <circle cx="832" cy="18" r="2.2" fill="#C9D1D9" />
+
+    <text x="690" y="34" text-anchor="middle" fill="#D99B38" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7" font-weight="600" letter-spacing="1.6">MY TASKS</text>
+    <text x="690" y="57" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="22" font-weight="700">
+      <tspan fill="#FFFFFF">To-Do </tspan><tspan fill="url(#amber-grad-light)">List</tspan>
+    </text>
+
+    <text x="690" y="72" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5">
+      Total: <tspan fill="#FFFFFF" font-weight="600">0</tspan><tspan dx="9">Done: </tspan><tspan fill="#FFFFFF" font-weight="600">0</tspan><tspan dx="9">Left: </tspan><tspan fill="#FFFFFF" font-weight="600">0</tspan>
+    </text>
+
+    <rect x="589" y="84" width="108" height="22" rx="6" fill="#151722" stroke="#2D3142" stroke-width="0.8" />
+    <text x="597" y="97.5" fill="#6E7681" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5">Add a new task...</text>
+
+    <rect x="702" y="84" width="36" height="22" rx="6" fill="#151722" stroke="#2D3142" stroke-width="0.8" />
+    <text x="720" y="97.5" text-anchor="middle" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5">Tag</text>
+
+    <rect x="743" y="84" width="48" height="22" rx="6" fill="url(#amber-grad-light)" />
+    <text x="767" y="97.5" text-anchor="middle" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="8" font-weight="700">+ Add</text>
+
+    <rect x="589" y="114" width="202" height="18" rx="9" fill="#141620" stroke="#262938" stroke-width="0.8" />
+    <rect x="656" y="116" width="68" height="14" rx="7" fill="#25283B" />
+    <text x="622" y="125.5" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5">All</text>
+    <text x="690" y="125.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600">Active</text>
+    <text x="758" y="125.5" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="7.5">Done</text>
+
+    <path d="M690 142 Q690 150 698 150 Q690 150 690 158 Q690 150 682 150 Q690 150 690 142 Z" fill="#8B949E" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="849" height="169" rx="12" stroke="#D0D7DE" stroke-width="1" />
+</svg>
