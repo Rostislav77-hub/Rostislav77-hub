@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner(black).jpeg" />
-    <source media="(prefers-color-scheme: light)" srcset="./banner(white).jpeg" />
-    <img alt="Rostyslav" src="./banner(black).jpeg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.jpeg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner-light.jpeg" />
+    <img alt="Rostyslav" src="./banner-dark.jpeg" width="100%" />
   </picture>
 </p>
 
