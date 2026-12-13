@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./banner.jpeg" alt="Rostyslav" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner(black).jpeg" />
+    <source media="(prefers-color-scheme: light)" srcset="./banner(white).jpeg" />
+    <img alt="Rostyslav" src="./banner(black).jpeg" width="100%" />
+  </picture>
 </p>
 
 <h3 align="center">Builder. Organizer. Problem Solver.</h3>
