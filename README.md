@@ -35,7 +35,7 @@ That curiosity turns into building: structured databases, cross-platform web too
   <img height="26" src="https://img.shields.io/badge/Node.js-1E232A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
   <img height="26" src="https://img.shields.io/badge/PostgreSQL-1E232A?style=flat-square&logo=postgresql&logoColor=4A90E2" alt="PostgreSQL" />
   <img height="26" src="https://img.shields.io/badge/Prisma-1E232A?style=flat-square&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
-  <img height="26" src="https://img.shields.io/badge/Supabase-1E232A?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img height="26" src="https://img.shields.io/badge/Firebase-1E232A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
 </p>
 
 <p>
